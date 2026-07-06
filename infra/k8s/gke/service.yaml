@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: tender-liskov-bcbeec0697-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: tender-liskov-bcbeec0697
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
